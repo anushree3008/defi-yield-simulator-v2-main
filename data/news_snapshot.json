@@ -1,0 +1,549 @@
+{
+  "fetched_at_utc": "2026-12-17T14:55:54.888167+00:00",
+  "articles": [
+    {
+      "source": "Cointelegraph",
+      "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+      "summary": "Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.",
+      "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "Macro / Crypto",
+      "matched_categories": [
+        "Macro / Crypto"
+      ],
+      "published_utc": "2026-12-17T14:00:00+00:00",
+      "published_display": "2026-12-17 14:00 UTC"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "DeFi",
+      "matched_categories": [
+        "BTC",
+        "DeFi"
+      ],
+      "published_utc": "2026-12-17T13:20:38+00:00",
+      "published_display": "2026-12-17 13:20 UTC"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+      "summary": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.",
+      "link": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "BTC",
+      "matched_categories": [
+        "BTC",
+        "ETH"
+      ],
+      "published_utc": "2026-12-17T13:13:17+00:00",
+      "published_display": "2026-12-17 13:13 UTC"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Tokenized stocks find an unlikely growth engine in memecoins",
+      "summary": "A Birdeye report found that tokenized stocks were the fastest-growing real-world asset class in 2026, with memecoin pairings helping fuel trading volumes.",
+      "link": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "Macro / Crypto",
+      "matched_categories": [
+        "Macro / Crypto"
+      ],
+      "published_utc": "2026-12-17T13:00:00+00:00",
+      "published_display": "2026-12-17 13:00 UTC"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+      "summary": "Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.",
+      "link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "Macro / Crypto",
+      "matched_categories": [
+        "Macro / Crypto"
+      ],
+      "published_utc": "2026-12-17T12:30:46+00:00",
+      "published_display": "2026-12-17 12:30 UTC"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+      "summary": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
+      "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "Macro / Crypto",
+      "matched_categories": [
+        "Macro / Crypto"
+      ],
+      "published_utc": "2026-12-17T11:39:11+00:00",
+      "published_display": "2026-12-17 11:39 UTC"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
+      "summary": "The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan.",
+      "link": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "Macro / Crypto",
+      "matched_categories": [
+        "Macro / Crypto"
+      ],
+      "published_utc": "2026-12-17T10:51:54+00:00",
+      "published_display": "2026-12-17 10:51 UTC"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Zcash activates quantum-resistant payments in latest network upgrade",
+      "summary": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.",
+      "link": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "Macro / Crypto",
+      "matched_categories": [
+        "Macro / Crypto"
+      ],
+      "published_utc": "2026-12-17T09:26:02+00:00",
+      "published_display": "2026-12-17 09:26 UTC"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+      "summary": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
+      "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "BTC",
+      "matched_categories": [
+        "BTC"
+      ],
+      "published_utc": "2026-12-17T08:17:35+00:00",
+      "published_display": "2026-12-17 08:17 UTC"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+      "summary": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly.",
+      "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "ETH",
+      "matched_categories": [
+        "ETH"
+      ],
+      "published_utc": "2026-12-17T05:14:29+00:00",
+      "published_display": "2026-12-17 05:14 UTC"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "SEC staff says certain DeFi lending activities don’t require registration",
+      "summary": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
+      "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "DeFi",
+      "matched_categories": [
+        "DeFi"
+      ],
+      "published_utc": "2026-12-17T00:44:15+00:00",
+      "published_display": "2026-12-17 00:44 UTC"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Robinhood joins crypto firms seeking US national bank charters",
+      "summary": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
+      "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "Macro / Crypto",
+      "matched_categories": [
+        "Macro / Crypto"
+      ],
+      "published_utc": "2026-12-16T23:54:23+00:00",
+      "published_display": "2026-12-16 23:54 UTC"
+    },
+    {
+      "source": "Decrypt",
+      "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+      "summary": "Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the limitations of its much hyped ability to read lips.",
+      "link": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
+      "category": "Macro / Crypto",
+      "matched_categories": [
+        "Macro / Crypto"
+      ],
+      "published_utc": "2026-12-16T22:15:02+00:00",
+      "published_display": "2026-12-16 22:15 UTC"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+      "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
+      "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "BTC",
+      "matched_categories": [
+        "BTC"
+      ],
+      "published_utc": "2026-12-16T21:44:46+00:00",
+      "published_display": "2026-12-16 21:44 UTC"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
+      "summary": "Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume.",
+      "link": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "Macro / Crypto",
+      "matched_categories": [
+        "Macro / Crypto"
+      ],
+      "published_utc": "2026-12-16T21:19:53+00:00",
+      "published_display": "2026-12-16 21:19 UTC"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+      "summary": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.",
+      "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+      "category": "BTC",
+      "matched_categories": [
+        "BTC"
+      ],
+      "published_utc": "2026-12-16T20:36:03+00:00",
+      "published_display": "2026-12-16 20:36 UTC"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
+      "summary": "Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday.",
+      "link": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "Macro / Crypto",
+      "matched_categories": [
+        "Macro / Crypto"
+      ],
+      "published_utc": "2026-12-16T20:20:56+00:00",
+      "published_display": "2026-12-16 20:20 UTC"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
+      "summary": "The Claude developer offered a private briefing instead, citing commercial and safety risks, as lawmakers seek evidence of how quickly artificial intelligence is accelerating the development of its own successors.",
+      "link": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
+      "category": "Macro / Crypto",
+      "matched_categories": [
+        "Macro / Crypto"
+      ],
+      "published_utc": "2026-12-16T19:46:03+00:00",
+      "published_display": "2026-12-16 19:46 UTC"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+      "summary": "The ARK Innovation ETF added about $16.2 million of Coinbase and Circle on Tuesday, funded by trimming Nvidia, as both crypto-linked stocks hit fresh one-year lows.",
+      "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
+      "category": "Macro / Crypto",
+      "matched_categories": [
+        "Macro / Crypto"
+      ],
+      "published_utc": "2026-12-16T19:17:12+00:00",
+      "published_display": "2026-12-16 19:17 UTC"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+      "summary": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
+      "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "BTC",
+      "matched_categories": [
+        "BTC"
+      ],
+      "published_utc": "2026-12-16T18:54:11+00:00",
+      "published_display": "2026-12-16 18:54 UTC"
+    },
+    {
+      "source": "Decrypt",
+      "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
+      "summary": "The Justice Department's emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already compromised government and corporate servers across dozens of countries.",
+      "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
+      "category": "Macro / Crypto",
+      "matched_categories": [
+        "Macro / Crypto"
+      ],
+      "published_utc": "2026-12-16T18:19:29+00:00",
+      "published_display": "2026-12-16 18:19 UTC"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
+      "summary": "Investors holding cryptocurrencies directly will face taxes on unrealized gains in 2029, with a shift to taxing only realized gains subject to further legislation.",
+      "link": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "Macro / Crypto",
+      "matched_categories": [
+        "Macro / Crypto"
+      ],
+      "published_utc": "2026-12-16T18:17:25+00:00",
+      "published_display": "2026-12-16 18:17 UTC"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
+      "summary": "The Nvidia CEO reportedly disclosed additional relationships with foreign nationals during classified testimony, as New York authorities investigate what the chipmaker’s board knew about his affairs and controversial business dealings.",
+      "link": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
+      "category": "Macro / Crypto",
+      "matched_categories": [
+        "Macro / Crypto"
+      ],
+      "published_utc": "2026-12-16T17:15:02+00:00",
+      "published_display": "2026-12-16 17:15 UTC"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+      "summary": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
+      "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "BTC",
+      "matched_categories": [
+        "BTC"
+      ],
+      "published_utc": "2026-12-16T16:24:15+00:00",
+      "published_display": "2026-12-16 16:24 UTC"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+      "summary": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach before the year ends.",
+      "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
+      "category": "BTC",
+      "matched_categories": [
+        "BTC"
+      ],
+      "published_utc": "2026-12-16T16:18:09+00:00",
+      "published_display": "2026-12-16 16:18 UTC"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
+      "summary": "Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week.",
+      "link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "ETH",
+      "matched_categories": [
+        "ETH",
+        "DeFi"
+      ],
+      "published_utc": "2026-12-16T13:15:00+00:00",
+      "published_display": "2026-12-16 13:15 UTC"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+      "summary": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
+      "link": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "BTC",
+      "matched_categories": [
+        "BTC"
+      ],
+      "published_utc": "2026-12-16T13:05:34+00:00",
+      "published_display": "2026-12-16 13:05 UTC"
+    },
+    {
+      "source": "Decrypt",
+      "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+      "summary": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. investors trade diversified exposure permissionlessly.",
+      "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
+      "category": "Macro / Crypto",
+      "matched_categories": [
+        "Macro / Crypto"
+      ],
+      "published_utc": "2026-12-16T13:01:02+00:00",
+      "published_display": "2026-12-16 13:01 UTC"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+      "summary": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.",
+      "link": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "Macro / Crypto",
+      "matched_categories": [
+        "Macro / Crypto"
+      ],
+      "published_utc": "2026-12-16T10:26:07+00:00",
+      "published_display": "2026-12-16 10:26 UTC"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+      "summary": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
+      "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "BTC",
+      "matched_categories": [
+        "BTC"
+      ],
+      "published_utc": "2026-12-16T10:05:34+00:00",
+      "published_display": "2026-12-16 10:05 UTC"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+      "summary": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
+      "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "BTC",
+      "matched_categories": [
+        "BTC"
+      ],
+      "published_utc": "2026-12-16T08:43:09+00:00",
+      "published_display": "2026-12-16 08:43 UTC"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+      "summary": "The foundation urged node operators to install Zebra 8.0.0 before Thursday’s NU8 upgrade, which will also halt new deposits into Sapling.",
+      "link": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "Macro / Crypto",
+      "matched_categories": [
+        "Macro / Crypto"
+      ],
+      "published_utc": "2026-12-16T08:07:29+00:00",
+      "published_display": "2026-12-16 08:07 UTC"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
+      "summary": "The crypto industry’s push toward quantum resistance could also be shaped by what Relm’s CEO calls the “invisible hand of progress” — the availability of insurance coverage.",
+      "link": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "Macro / Crypto",
+      "matched_categories": [
+        "Macro / Crypto"
+      ],
+      "published_utc": "2026-12-16T04:32:00+00:00",
+      "published_display": "2026-12-16 04:32 UTC"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
+      "summary": "Turkish news agency İhlas Haber Ajansı listed Sirer’s X handle among accounts allegedly used by suspects to direct users to prediction markets.",
+      "link": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "Macro / Crypto",
+      "matched_categories": [
+        "Macro / Crypto"
+      ],
+      "published_utc": "2026-12-16T03:29:45+00:00",
+      "published_display": "2026-12-16 03:29 UTC"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
+      "summary": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.",
+      "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "ETH",
+      "matched_categories": [
+        "ETH"
+      ],
+      "published_utc": "2026-12-16T01:55:33+00:00",
+      "published_display": "2026-12-16 01:55 UTC"
+    },
+    {
+      "source": "Decrypt",
+      "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
+      "summary": "The popular streamer is building a Roblox game by yelling at AI agents, threatening to fire them, and throwing money at them. Welcome to rage coding.",
+      "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
+      "category": "Macro / Crypto",
+      "matched_categories": [
+        "Macro / Crypto"
+      ],
+      "published_utc": "2026-12-15T22:32:00+00:00",
+      "published_display": "2026-12-15 22:32 UTC"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
+      "summary": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.",
+      "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "BTC",
+      "matched_categories": [
+        "BTC"
+      ],
+      "published_utc": "2026-12-15T22:02:20+00:00",
+      "published_display": "2026-12-15 22:02 UTC"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
+      "summary": "The regulatory relief could open new trading and settlement channels for the $16 trillion US ETF industry without requiring issuers to create separate funds.",
+      "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "Macro / Crypto",
+      "matched_categories": [
+        "Macro / Crypto"
+      ],
+      "published_utc": "2026-12-15T21:47:40+00:00",
+      "published_display": "2026-12-15 21:47 UTC"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
+      "summary": "Risk adviser LlamaRisk wants to halt new borrowing of four tokens, including LINK and GNO, across several Aave markets to limit exposure to bad debt.",
+      "link": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "DeFi",
+      "matched_categories": [
+        "DeFi"
+      ],
+      "published_utc": "2026-12-15T21:10:26+00:00",
+      "published_display": "2026-12-15 21:10 UTC"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
+      "summary": "The Zcash Foundation released Zebra 8.0.0, setting the stage for Thursday's network upgrade, which introduces quantum-resistant signatures for transparent payments and begins retiring the cryptocurrency's older Sapling shielded privacy pool.",
+      "link": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
+      "category": "Macro / Crypto",
+      "matched_categories": [
+        "Macro / Crypto"
+      ],
+      "published_utc": "2026-12-15T20:46:03+00:00",
+      "published_display": "2026-12-15 20:46 UTC"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
+      "summary": "The chipmaker's retreat puts billions of dollars in potential sales in question, just days before Commerce Secretary Howard Lutnick faces lawmakers over Washington's handling of restrictions on advanced AI chips.",
+      "link": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips",
+      "category": "Macro / Crypto",
+      "matched_categories": [
+        "Macro / Crypto"
+      ],
+      "published_utc": "2026-12-15T20:26:28+00:00",
+      "published_display": "2026-12-15 20:26 UTC"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
+      "summary": "Anthropic shares hit a fresh high after securing a 15-year lease in Sydney, as bullish Wall Street forecasts and growing computing demand fuel the AI company's post-IPO stock rally.",
+      "link": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
+      "category": "Macro / Crypto",
+      "matched_categories": [
+        "Macro / Crypto"
+      ],
+      "published_utc": "2026-12-15T19:16:03+00:00",
+      "published_display": "2026-12-15 19:16 UTC"
+    },
+    {
+      "source": "Decrypt",
+      "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
+      "summary": "The first-of-its-kind no-action letter lets a single 1940 Act fund issue shares in both conventional and tokenized form, convertible one-for-one, with the token serving as the actual fund share.",
+      "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
+      "category": "Macro / Crypto",
+      "matched_categories": [
+        "Macro / Crypto"
+      ],
+      "published_utc": "2026-12-15T18:46:03+00:00",
+      "published_display": "2026-12-15 18:46 UTC"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
+      "summary": "Head of investor relations CJ Jain said on a podcast that Strategy sold too much Stretch preferred stock during early-2026's enthusiasm, a rare admission of error from the Bitcoin treasury giant.",
+      "link": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
+      "category": "BTC",
+      "matched_categories": [
+        "BTC"
+      ],
+      "published_utc": "2026-12-15T18:16:03+00:00",
+      "published_display": "2026-12-15 18:16 UTC"
+    },
+    {
+      "source": "Decrypt",
+      "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+      "summary": "Anthropic's stock unlock and Nvidia's leadership drama drove trading on Decrypt, as Bitcoin and Ethereum edged higher and NEAR slid.",
+      "link": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
+      "category": "BTC",
+      "matched_categories": [
+        "BTC",
+        "ETH"
+      ],
+      "published_utc": "2026-12-15T17:29:27+00:00",
+      "published_display": "2026-12-15 17:29 UTC"
+    }
+  ]
+}
